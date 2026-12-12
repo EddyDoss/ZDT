@@ -45,6 +45,16 @@ Android, USB communication, Zebra Programming Language (ZPL) and industrial prin
 
 Android development, USB communication, ZPL handling and industrial printer administration. Compatibility depends on printer model and firmware. ZDT is an independent utility, not an official Zebra product.
 
+## Operational Value
+
+Industrial printer staging frequently involves applying the same configuration to multiple printers. ZDT enables a mobile, parallel USB-based workflow for reusable ZPL command sequences.
+
+- Reduces repeated per-printer configuration operations.
+- Reuses common ZPL commands across compatible equipment.
+- Offers a mobile alternative to workstation-based printer administration.
+
+See the [workflow and operational impact case study](docs/BUSINESS-IMPACT.md) for a representative workflow, process diagrams, limitations and evaluation criteria.
+
 ## Screenshots & Demonstrations
 
 Visual demonstrations and screenshots will be added as the public documentation evolves.
