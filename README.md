@@ -39,11 +39,24 @@ flowchart LR
 
 ## Technology Stack
 
-Android, USB communication, Zebra Programming Language (ZPL) and industrial printer administration.
+Android, USB Host/OTG, Zebra Programming Language (ZPL) and industrial printer administration.
 
 ## Engineering Focus
 
 Android development, USB communication, ZPL handling and industrial printer administration. Compatibility depends on printer model and firmware. ZDT is an independent utility, not an official Zebra product.
+
+### Implementation details
+
+ZDT operates from an Android device acting as a USB host for compatible industrial printers.
+
+- **Device communication:** direct USB connectivity to supported Zebra equipment, using suitable host or OTG hardware.
+- **Command interface:** ZPL commands and reusable command sequences for printer configuration.
+- **Deployment orchestration:** multiple connected printers can receive configuration operations in parallel.
+- **Mobile administration:** printer configuration and deployment are performed from Android rather than requiring a dedicated Windows workstation.
+
+### Engineering and compatibility
+
+The core engineering problem is coordinating several USB-connected printers while maintaining reliable communication and verifying results for each target. Earlier development also covered firmware-update workflows. Printer identification, bidirectional status handling, additional command languages such as SGD and CPCL, exact firmware-update support and the tested model matrix require confirmation against the current source before being presented as supported capabilities.
 
 ## Operational Value
 
