@@ -15,6 +15,8 @@ ZDT is an Android application designed to simplify the administration and deploy
 - Sending Zebra Programming Language (ZPL) commands.
 - Deployment of multiple commands across connected printers in parallel.
 - Designed for industrial printer staging and maintenance.
+- Mobile configuration workflows inspired by Zebra Setup Utilities.
+- Reusable ZPL command sequences for deployment-oriented operations.
 
 ## Use Cases
 
@@ -26,9 +28,22 @@ ZDT is an Android application designed to simplify the administration and deploy
 
 An Android application communicates with connected printers over USB. A deployment workflow coordinates ZPL command execution across compatible devices.
 
+The Android host communicates with compatible printers through USB and coordinates parallel command deployment.
+
+```mermaid
+flowchart LR
+    C[ZPL commands] --> A[ZDT Android host]
+    A --> P1[USB printer A]
+    A --> P2[USB printer B]
+```
+
 ## Technology Stack
 
 Android, USB communication, Zebra Programming Language (ZPL) and industrial printer administration.
+
+## Engineering Focus
+
+Android development, USB communication, ZPL handling and industrial printer administration. Compatibility depends on printer model and firmware. ZDT is an independent utility, not an official Zebra product.
 
 ## Screenshots & Demonstrations
 
@@ -36,7 +51,9 @@ Visual demonstrations and screenshots will be added as the public documentation 
 
 ## Project Status
 
-This repository presents the project for professional portfolio and documentation purposes. It does not contain application source code, installers or downloadable builds. The description reflects the project's intended scope and is not a guarantee of production readiness or compatibility.
+**Functional Android application.**
+
+This repository is a public documentation showcase, not a software distribution. Source code, installers and downloadable builds are not included. Functional status does not imply universal hardware compatibility or independent certification.
 
 ## Roadmap
 
